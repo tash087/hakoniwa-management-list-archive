@@ -136,36 +136,36 @@
     "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">運営規約を改正し、運営権限の付与と副サーバー主について整理しました。2026年10月27日公布、11月1日施行です。あわせて、ワールド・建築ガイドラインを改正し、抽選型のショップの扱いを明確にして、「機能の停止」を定義しました。こちらは10月27日公布、11月7日施行です。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"
   },
   {
-    "id": "10-26-1_30-town-rules",
-    "title": "【重要】町・土地保護規約を制定しました（11/7施行）",
-    "date": "2026.10.26",
-    "category_id": "4",
-    "author": "運営チーム",
-    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">町・土地保護規約を新たに定め、2026年10月26日に公布しました（11月7日施行）。あわせて使い方のページを新設し、施設建築フォーラムの案内を追加しました。運営の承認による土地の保護は廃止し、使い方は HakoniwaTown の金のシャベルによる操作に合わせています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">現在の内容は、11月22日の改正を反映しています。詳しくは、<a href=\"https://docs.hakoniwa-craft.com/town-protection\" target=\"_blank\" rel=\"noopener noreferrer\">町・土地保護規約</a>をご覧ください。</p>"
-  },
-  {
-    "id": "10-26-1_20-license",
-    "title": "【お知らせ】公式コンテンツライセンスを新設しました（11/7施行）",
-    "date": "2026.10.26",
-    "category_id": "4",
-    "author": "運営チーム",
-    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">「箱庭クラフト公式コンテンツライセンス」（全十条）を制定し、2026年10月26日に公布しました（11月7日施行）。公式のワールド・建築物、ロゴ・マスコット、プラグイン、ドキュメントなどを、だれが、どこまで使えるかを定めています。英語の参考訳もあります。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は、<a href=\"https://docs.hakoniwa-craft.com/license\" target=\"_blank\" rel=\"noopener noreferrer\">公式コンテンツライセンス</a>をご覧ください。</p>"
-  },
-  {
-    "id": "10-26-1_10-docs-renewal",
-    "title": "【重要】ドキュメントサイトを刷新し、規約を簡素化しました（規約は11/7施行）",
-    "date": "2026.10.26",
-    "category_id": "4",
-    "author": "運営チーム",
-    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式ドキュメントサイトの構成、読みやすさ、トップページ、配色、サイドバーを見直しました。あわせて、規約を簡素化する改正を2026年10月26日に公布しました（11月7日施行）。章立てと枝番を廃止して通し番号に改め、文書の名称をそろえました。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">利用規約には、サーバー外の言動や、お知らせの効力と方法なども追記しました。基本ルールやQ&Aなどの用語は、「プレイヤー」「利用規約」に統一しています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は、<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"
-  },
-  {
     "id": "10-26-1_00-travel-rename",
     "title": "【アップデート】HakoniwaWarpをHakoniwaTravelへ改称しました",
     "date": "2026.10.26",
     "category_id": "2",
     "author": "運営チーム",
     "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">移動用プラグイン HakoniwaWarp の名称を HakoniwaTravel に改めました（1.4.0）。/home・/warp・/tpa などの使い方は変わりません。旧URLは新しい説明書へ転送されます。あわせて、HakoniwaCoreの説明書も更新しました。</p>"
+  },
+  {
+    "id": "10-26-1_30-town-rules",
+    "title": "【重要】町・土地保護規約を制定しました（11/7施行）",
+    "date": "2026.10.25",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">町・土地保護規約を新たに定めました（2026年10月26日公布、11月7日施行）。あわせて使い方のページを新設し、施設建築フォーラムの案内を追加しました。運営の承認による土地の保護は廃止し、使い方は HakoniwaTown の金のシャベルによる操作に合わせています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">現在の内容は、11月22日の改正を反映しています。詳しくは、<a href=\"https://docs.hakoniwa-craft.com/town-protection\" target=\"_blank\" rel=\"noopener noreferrer\">町・土地保護規約</a>をご覧ください。</p>"
+  },
+  {
+    "id": "10-26-1_20-license",
+    "title": "【お知らせ】公式コンテンツライセンスを新設しました（11/7施行）",
+    "date": "2026.10.25",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">「箱庭クラフト公式コンテンツライセンス」（全十条）を制定しました（2026年10月26日公布、11月7日施行）。公式のワールド・建築物、ロゴ・マスコット、プラグイン、ドキュメントなどを、だれが、どこまで使えるかを定めています。英語の参考訳もあります。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は、<a href=\"https://docs.hakoniwa-craft.com/license\" target=\"_blank\" rel=\"noopener noreferrer\">公式コンテンツライセンス</a>をご覧ください。</p>"
+  },
+  {
+    "id": "10-26-1_10-docs-renewal",
+    "title": "【重要】ドキュメントサイトを刷新し、規約を簡素化しました（規約は11/7施行）",
+    "date": "2026.10.25",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式ドキュメントサイトの構成、読みやすさ、トップページ、配色、サイドバーを見直しました。あわせて、規約を簡素化する改正を行いました（2026年10月26日公布、11月7日施行）。章立てと枝番を廃止して通し番号に改め、文書の名称をそろえました。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">利用規約には、サーバー外の言動や、お知らせの効力と方法なども追記しました。基本ルールやQ&Aなどの用語は、「プレイヤー」「利用規約」に統一しています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は、<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"
   },
   {
     "id": "10-22-1_00-stream-rules",

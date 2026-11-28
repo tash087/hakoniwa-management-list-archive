@@ -1,5 +1,221 @@
 [
   {
+    "id": "11-28-1_30-site-update",
+    "title": "【お知らせ】公式サイトのギャラリーと参加方法の案内、投票ページを更新しました",
+    "date": "2026.11.28",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトを更新しました。</p><ul style=\"list-style-type: square; padding-left: 20px; margin-bottom: 15px; color: #444444; line-height: 1.7;\"><li style=\"margin-bottom: 5px;\"><strong>建築ギャラリー：</strong>写真を拡大して表示できるようになりました。</li><li style=\"margin-bottom: 5px;\"><strong>統合版接続ガイド：</strong>参加方法をタブで切り替えられるようにし、「接続できないとき」の折りたたみを追加しました。暗い表示で文字が読めない箇所も直しました。</li><li style=\"margin-bottom: 5px;\"><strong>投票ページ：</strong>主な投票先を MinePortal・MaikuraLink・mineserver.jp の3つにし、ほかの掲載先はページ末尾の折りたたみに移しました。あわせて、投票特典の説明からダイヤモンドの記載を削除しました。実際の投票特典に、ダイヤモンドなどのアイテムは含まれていません。</li></ul>"
+  },
+  {
+    "id": "11-28-1_20-event-rules",
+    "title": "【イベント】ロビーリニューアルイベントの応募要項を改定しました（11/28施行）",
+    "date": "2026.11.28",
+    "category_id": "3",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">1周年記念「ロビーワールド」リニューアルイベントの応募要項を改定し、2026年11月28日に公布・即日施行しました。結果発表で公表することがある事項に、「その他審査の結果に関する事項」を加えました。特設ページにも同じ内容を追記しています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">応募要項は<a href=\"https://docs.hakoniwa-craft.com/event-entry-lobby-renewal-365\" target=\"_blank\" rel=\"noopener noreferrer\">こちら</a>、特設ページは<a href=\"https://hakoniwa-craft.com/event-lobby-renewal-365\" target=\"_blank\" rel=\"noopener noreferrer\">こちら</a>をご覧ください。</p>"
+  },
+  {
+    "id": "11-28-1_10-eve-festival",
+    "title": "【イベント】1周年イベントの前夜祭雑談会を開催します",
+    "date": "2026.11.28",
+    "category_id": "3",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">箱庭クラフト1周年イベントの前夜祭として、雑談会を公式Discordのボイスチャットで開催します。開催日は、2026年11月28日と29日の2日間です。途中参加・途中退出は自由で、聞き専でも参加できます。一部の参加者が配信する場合があります。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">なお、日程は前後する場合があります。開始のご案内は、公式Discordで改めてお知らせします。</p>"
+  },
+  {
+    "id": "11-24-1_00-consent",
+    "title": "【重要】規約への同意の確認方法を改めました（11/24施行）",
+    "date": "2026.11.24",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">規約等への同意の確認方法を改め、2026年11月24日に公布・即日施行しました。ゲームサーバーでは、接続した時点で同意したとみなす形をやめ、チュートリアルを始める前の画面で同意を確認します。公式Discordでは、参加時の同意の選択で確認します。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">利用規約をはじめとする関連規定に同意するまでは、確認に答える以外の操作ができません。同意しない場合は、サーバーを利用できません。同意の記録として、同意した日時と確認した版などを保存します。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">詳しくは、<a href=\"https://docs.hakoniwa-craft.com/terms\" target=\"_blank\" rel=\"noopener noreferrer\">利用規約</a>と<a href=\"https://docs.hakoniwa-craft.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">プライバシーポリシー</a>の第二条をご覧ください。</p>"
+  },
+  {
+    "id": "11-22-1_10-store",
+    "title": "【お知らせ】ストアでの支援を「応援」の方式に変更しました",
+    "date": "2026.11.22",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">ストアでの有償の支援を、「応援」の方式に変更しました。応援の対価は、応援者名の掲載です（匿名も選べます）。ゲームの中で有利になる特典はありません。月額の応援では、段階に応じた名前の色（見た目のみ）も使えます。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">金額は、単発が500円以上の自由額、月額が500円・1,000円・2,000円の3段階です。申し込みは、応援のページに「受付中」と表示されてからできます。受付の開始は、公式サイトと公式Discordでご案内します。</p>"
+  },
+  {
+    "id": "11-22-1_00-large-update",
+    "title": "【アップデート】大規模アップデートを実施しました",
+    "date": "2026.11.22",
+    "category_id": "2",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">2026年11月21日から22日にかけて、自作プラグインの新しい版をサーバーに導入しました。あわせて、サービスの利用規約等を改定し、2026年11月23日より施行します。</p><ul style=\"list-style-type: square; padding-left: 20px; margin-bottom: 15px; color: #444444; line-height: 1.7;\"><li style=\"margin-bottom: 5px;\"><strong>土地保護：</strong>自作の HakoniwaTown へ移行しました。個人の土地の保護は無料で作成でき、長期間ログインしなくても自動では外れません（運営が必要と認めた場合は、手作業で外すことがあります）。</li><li style=\"margin-bottom: 5px;\"><strong>メニューと案内：</strong>案内は /hmenu に集約しました。</li><li style=\"margin-bottom: 5px;\"><strong>Likes・施錠・スキル：</strong>建築への「いいね」機能と施錠の機能を拡充し、スキルは自作の HakoniwaSkills へ移行しました。</li><li style=\"margin-bottom: 5px;\"><strong>そのほか：</strong>鉄道（HakoniwaTransit）の運賃を廃止しました。</li></ul><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">変更の詳細と改定後の規約は、<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"
+  },
+  {
+    "id": "11-18-1_00-shop-update",
+    "title": "【アップデート】HakoniwaShopの機能を追加しました",
+    "date": "2026.11.18",
+    "category_id": "2",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">11月中旬に、HakoniwaShopを更新しました。</p><ul style=\"list-style-type: square; padding-left: 20px; margin-bottom: 15px; color: #444444; line-height: 1.7;\"><li style=\"margin-bottom: 5px;\"><strong>11月14日：</strong>作品IDを指定して、離れた場所のいいね看板にも紐づけられるようになりました。</li><li style=\"margin-bottom: 5px;\"><strong>11月15日：</strong>いいね看板を設置する義務をいったん止めました。あわせて、在庫・空き・所持金が足りないときに買える分だけ取引できるなど、取引の機能を追加しました。</li><li style=\"margin-bottom: 5px;\"><strong>11月18日：</strong>運営のショップ（Admin Shop）は、設置者が誰でも制限なく売り買いできるようになりました。</li></ul><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">使い方は、<a href=\"https://docs.hakoniwa-craft.com/plugins/HakoniwaShop\" target=\"_blank\" rel=\"noopener noreferrer\">HakoniwaShopの説明書</a>をご覧ください。</p>"
+  },
+  {
+    "id": "11-14-1_00-auto-delete",
+    "title": "【アップデート】プラグインの記録を期間で自動削除する仕組みを廃止しました",
+    "date": "2026.11.14",
+    "category_id": "2",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">2026年11月14日、次のプラグインで、履歴などの記録を期間で自動削除する仕組みを廃止しました。対象は、HakoniwaChat・Core・Personality・Lock・Market・Stockです。消さなくなる記録の内容は、各プラグインの説明書をご覧ください。</p>"
+  },
+  {
+    "id": "11-11-1_00-warp-names",
+    "title": "【お知らせ】移動コマンドの表記を現行のワープ名に改めました",
+    "date": "2026.11.11",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトの移動コマンドの表記を、現在のワープ名に改めました。</p><ul style=\"list-style-type: square; padding-left: 20px; margin-bottom: 15px; color: #444444; line-height: 1.7;\"><li style=\"margin-bottom: 5px;\">/warp life → /warp 生活ワールド入口</li><li style=\"margin-bottom: 5px;\">/warp Sigen → /warp 資源</li></ul><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">ドキュメントサイトの案内も、移動コマンドや額縁の自動施錠などを現在の内容に合わせました。</p>"
+  },
+  {
+    "id": "11-07-1_30-plugin-list",
+    "title": "【お知らせ】導入プラグイン一覧をサーバーの現状（63個）に合わせ、統合版の参加方法の案内を直しました",
+    "date": "2026.11.07",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトの導入プラグイン一覧を、サーバーの現状に合わせて63個に更新し、使っていないプラグインの記述も直しました。統合版の参加方法には、公式Xboxアカウント HAKONIWASRV2 をフレンドに追加して参加する方法の案内を反映しました。</p>"
+  },
+  {
+    "id": "11-07-1_20-gallery",
+    "title": "【お知らせ】建築ギャラリーに画像27枚を追加しました",
+    "date": "2026.11.07",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトの建築ギャラリーに画像を27枚追加し、合計33枚になりました。</p>"
+  },
+  {
+    "id": "11-07-1_10-event-revision",
+    "title": "【イベント】ロビーリニューアルイベントの特設ページと応募要項を改定しました（11/7施行）",
+    "date": "2026.11.07",
+    "category_id": "3",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">1周年記念ロビーリニューアルイベントの特設ページを、最新の募集要項に合わせて改定しました。応募作品へのフィードバック、結果発表での公表、応募作品の取り扱いについての注記を加えています。あわせて、応募要項・募集要項・基本ルール・特定商取引法に基づく表記を改正し、2026年11月7日に公布・即日施行しました。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">特設ページは<a href=\"https://hakoniwa-craft.com/event-lobby-renewal-365\" target=\"_blank\" rel=\"noopener noreferrer\">こちら</a>です。</p>"
+  },
+  {
+    "id": "11-07-1_00-halloween-end",
+    "title": "【お知らせ】公式サイトのハロウィン装飾を通常のデザインに戻しました",
+    "date": "2026.11.07",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトのハロウィン装飾を、通常のデザインに戻しました。</p>"
+  },
+  {
+    "id": "11-01-1_10-content-recruit",
+    "title": "【お知らせ】コンテンツ部門の専用応募フォームを公開しました",
+    "date": "2026.11.01",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">コンテンツ部門の募集は、総合の運営応募フォームとは別の、専用フォームで受け付けます。運営活動は、基本的に無償のボランティアです。業務内容によって報酬が提供される場合がありますが、約束するものではありません。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">応募は<a href=\"https://forms.gle/6MLR86QSAA4rj936A\" target=\"_blank\" rel=\"noopener noreferrer\">専用フォーム</a>からお願いします。</p>"
+  },
+  {
+    "id": "11-01-1_00-eve-form",
+    "title": "【イベント】前夜祭雑談会の参加確認フォームを公開しました",
+    "date": "2026.11.01",
+    "category_id": "3",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">1周年イベントの審査期間の前に開く「前夜祭」雑談会について、参加確認フォームを公開しました。回答期限は2026年11月21日です。審査配信の日程アンケートとは別のフォームです。</p>"
+  },
+  {
+    "id": "10-31-1_00-halloween-site",
+    "title": "【お知らせ】公式サイトをハロウィン仕様にしました",
+    "date": "2026.10.31",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトのトップページをハロウィン仕様に変更し、全ページ共通でロゴとフッターにパンプキンの装飾を追加しました。</p>"
+  },
+  {
+    "id": "10-27-1_00-rules-revision",
+    "title": "【重要】運営規約とワールド・建築ガイドラインを改正しました",
+    "date": "2026.10.27",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">運営規約を改正し、運営権限の付与と副サーバー主について整理しました。2026年10月27日公布、11月1日施行です。あわせて、ワールド・建築ガイドラインを改正し、抽選型のショップの扱いを明確にして、「機能の停止」を定義しました。こちらは10月27日公布、11月7日施行です。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"
+  },
+  {
+    "id": "10-26-1_30-town-rules",
+    "title": "【重要】町・土地保護規約を制定しました（11/7施行）",
+    "date": "2026.10.26",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">町・土地保護規約を新たに定め、2026年10月26日に公布しました（11月7日施行）。あわせて使い方のページを新設し、施設建築フォーラムの案内を追加しました。運営の承認による土地の保護は廃止し、使い方は HakoniwaTown の金のシャベルによる操作に合わせています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">現在の内容は、11月22日の改正を反映しています。詳しくは、<a href=\"https://docs.hakoniwa-craft.com/town-protection\" target=\"_blank\" rel=\"noopener noreferrer\">町・土地保護規約</a>をご覧ください。</p>"
+  },
+  {
+    "id": "10-26-1_20-license",
+    "title": "【お知らせ】公式コンテンツライセンスを新設しました（11/7施行）",
+    "date": "2026.10.26",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">「箱庭クラフト公式コンテンツライセンス」（全十条）を制定し、2026年10月26日に公布しました（11月7日施行）。公式のワールド・建築物、ロゴ・マスコット、プラグイン、ドキュメントなどを、だれが、どこまで使えるかを定めています。英語の参考訳もあります。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は、<a href=\"https://docs.hakoniwa-craft.com/license\" target=\"_blank\" rel=\"noopener noreferrer\">公式コンテンツライセンス</a>をご覧ください。</p>"
+  },
+  {
+    "id": "10-26-1_10-docs-renewal",
+    "title": "【重要】ドキュメントサイトを刷新し、規約を簡素化しました（規約は11/7施行）",
+    "date": "2026.10.26",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式ドキュメントサイトの構成、読みやすさ、トップページ、配色、サイドバーを見直しました。あわせて、規約を簡素化する改正を2026年10月26日に公布しました（11月7日施行）。章立てと枝番を廃止して通し番号に改め、文書の名称をそろえました。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">利用規約には、サーバー外の言動や、お知らせの効力と方法なども追記しました。基本ルールやQ&Aなどの用語は、「プレイヤー」「利用規約」に統一しています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は、<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"
+  },
+  {
+    "id": "10-26-1_00-travel-rename",
+    "title": "【アップデート】HakoniwaWarpをHakoniwaTravelへ改称しました",
+    "date": "2026.10.26",
+    "category_id": "2",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">移動用プラグイン HakoniwaWarp の名称を HakoniwaTravel に改めました（1.4.0）。/home・/warp・/tpa などの使い方は変わりません。旧URLは新しい説明書へ転送されます。あわせて、HakoniwaCoreの説明書も更新しました。</p>"
+  },
+  {
+    "id": "10-22-1_00-stream-rules",
+    "title": "【イベント】審査配信での応募作品の公開と利用について定めました（10/23施行）",
+    "date": "2026.10.22",
+    "category_id": "3",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">1周年記念ロビーリニューアルイベントについて、審査員の審査配信での応募作品の公開、審査用サーバー、応募作品の利用許諾について、応募要項と利用規約に定めました。2026年10月22日公布、10月23日施行です。審査期間中、審査員は自身の配信で応募作品を映して講評できます。作品の紹介は、応募者の氏名やMinecraft IDを表示せず、応募番号と作品名のみで行います。</p>"
+  },
+  {
+    "id": "10-20-1_00-judges",
+    "title": "【イベント】1周年記念イベントの審査員に、せなさんとゆなさんを追加しました",
+    "date": "2026.10.20",
+    "category_id": "3",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">1周年記念ロビーリニューアルイベントの特設ページの審査員に、せなさんとゆなさんを追加しました。お二人のSNSへのリンクも掲載しています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">特設ページは<a href=\"https://hakoniwa-craft.com/event-lobby-renewal-365\" target=\"_blank\" rel=\"noopener noreferrer\">こちら</a>です。</p>"
+  },
+  {
+    "id": "10-12-1_10-shop-rules",
+    "title": "【重要】個人ショップを許可し、ショップワールドの申請・契約更新を廃止しました",
+    "date": "2026.10.12",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">ショップに関する取り扱いを改めました（2026年10月12日公布、10月19日施行）。</p><ul style=\"list-style-type: square; padding-left: 20px; margin-bottom: 15px; color: #444444; line-height: 1.7;\"><li style=\"margin-bottom: 5px;\">生活ワールドの個人ショップを、箱庭Likesの看板の設置を条件に許可しました。</li><li style=\"margin-bottom: 5px;\">ショップワールドの出店申請・区画割り当て・契約更新を廃止しました。</li><li style=\"margin-bottom: 5px;\">AdminShopは順次廃止とし、大半は箱庭マーケットで補える旨を追記しました。</li><li style=\"margin-bottom: 5px;\">看板のないショップ部分への措置は、撤去ではなく、機能の停止とショップ設置権限の制限に改め、弁明と解除の手続きを定めました。</li></ul><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトに「公共施設とショップの簡易ルール」のページも追加しました。なお、看板の設置の条件は、11月22日の改正（11月23日施行）でなくなりました。</p>"
+  },
+  {
+    "id": "10-12-1_00-rules-support",
+    "title": "【重要】規約を統合・再編し、支援規定を新設しました（10/19施行）",
+    "date": "2026.10.12",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">規約の統合・再編を行い、支援規定を新設しました。2026年10月12日公布、10月19日施行です。支援・購入の問い合わせ窓口や、ポイントに関する定めも明記しました。なお、支援規定は施行前の10月18日に改め、改めた内容を10月19日から施行しました。旧文書は過去版として確認できます。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"
+  },
+  {
+    "id": "10-10-1_00-halloween-page",
+    "title": "【イベント】ハロウィンイベントの特設ページとイベント一覧を新設しました",
+    "date": "2026.10.10",
+    "category_id": "3",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトにイベント一覧のページと、ハロウィンイベントの特設ページを新設しました。特設ページには、開催日時と内容、専用のデザインを反映しています。公式サイトの案内（楽しむ・ページ一覧）からも、イベント一覧へ移動できます。</p>"
+  },
+  {
+    "id": "10-07-1_00-rights-rules",
+    "title": "【重要】権利・コンテンツ規定を改定しました（10/7施行）",
+    "date": "2026.10.07",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">権利・コンテンツ規定を改定し、2026年10月7日に公布・即日施行しました。運営が二次創作物・配信映像を広報に利用する場合の定めを新設し、条番号を繰り上げました。利用停止を申し出る手順は、各種申請・手続きの細則に追加しました。これに先立ち、運営メンバーの募集に合わせて、10月6日に運営規約と運営メンバー募集要項も改定しています（公布・即日施行）。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"
+  },
+  {
     "id": "10-5-1_20-site-pages",
     "title": "【お知らせ】公式サイトに「基本ルール」「Hakoniwa Suite」のページを新設しました",
     "date": "2026.10.05",

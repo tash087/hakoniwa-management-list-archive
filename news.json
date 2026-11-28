@@ -26,10 +26,10 @@
   {
     "id": "11-24-1_00-consent",
     "title": "【重要】規約への同意の確認方法を改めました（11/24施行）",
-    "date": "2026.11.24",
+    "date": "2026.11.23",
     "category_id": "4",
     "author": "運営チーム",
-    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">規約等への同意の確認方法を改め、2026年11月24日に公布・即日施行しました。ゲームサーバーでは、接続した時点で同意したとみなす形をやめ、チュートリアルを始める前の画面で同意を確認します。公式Discordでは、参加時の同意の選択で確認します。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">利用規約をはじめとする関連規定に同意するまでは、確認に答える以外の操作ができません。同意しない場合は、サーバーを利用できません。同意の記録として、同意した日時と確認した版などを保存します。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">詳しくは、<a href=\"https://docs.hakoniwa-craft.com/terms\" target=\"_blank\" rel=\"noopener noreferrer\">利用規約</a>と<a href=\"https://docs.hakoniwa-craft.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">プライバシーポリシー</a>の第二条をご覧ください。</p>"
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">規約等への同意の確認方法を改めました（2026年11月24日公布・即日施行）。ゲームサーバーでは、接続した時点で同意したとみなす形をやめ、チュートリアルを始める前の画面で同意を確認します。公式Discordでは、参加時の同意の選択で確認します。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">利用規約をはじめとする関連規定に同意するまでは、確認に答える以外の操作ができません。同意しない場合は、サーバーを利用できません。同意の記録として、同意した日時と確認した版などを保存します。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">詳しくは、<a href=\"https://docs.hakoniwa-craft.com/terms\" target=\"_blank\" rel=\"noopener noreferrer\">利用規約</a>と<a href=\"https://docs.hakoniwa-craft.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">プライバシーポリシー</a>の第二条をご覧ください。</p>"
   },
   {
     "id": "11-22-1_10-store",
@@ -154,7 +154,7 @@
   {
     "id": "10-26-1_20-license",
     "title": "【お知らせ】公式コンテンツライセンスを新設しました（11/7施行）",
-    "date": "2026.10.25",
+    "date": "2026.10.24",
     "category_id": "4",
     "author": "運営チーム",
     "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">「箱庭クラフト公式コンテンツライセンス」（全十条）を制定しました（2026年10月26日公布、11月7日施行）。公式のワールド・建築物、ロゴ・マスコット、プラグイン、ドキュメントなどを、だれが、どこまで使えるかを定めています。英語の参考訳もあります。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は、<a href=\"https://docs.hakoniwa-craft.com/license\" target=\"_blank\" rel=\"noopener noreferrer\">公式コンテンツライセンス</a>をご覧ください。</p>"
@@ -162,7 +162,7 @@
   {
     "id": "10-26-1_10-docs-renewal",
     "title": "【重要】ドキュメントサイトを刷新し、規約を簡素化しました（規約は11/7施行）",
-    "date": "2026.10.25",
+    "date": "2026.10.24",
     "category_id": "4",
     "author": "運営チーム",
     "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式ドキュメントサイトの構成、読みやすさ、トップページ、配色、サイドバーを見直しました。あわせて、規約を簡素化する改正を行いました（2026年10月26日公布、11月7日施行）。章立てと枝番を廃止して通し番号に改め、文書の名称をそろえました。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">利用規約には、サーバー外の言動や、お知らせの効力と方法なども追記しました。基本ルールやQ&Aなどの用語は、「プレイヤー」「利用規約」に統一しています。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">全文は、<a href=\"https://docs.hakoniwa-craft.com/\" target=\"_blank\" rel=\"noopener noreferrer\">公式ドキュメントサイト</a>に掲載しています。</p>"

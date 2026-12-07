@@ -1,5 +1,29 @@
 [
   {
+    "id": "12-07-1_30-site-renewal",
+    "title": "【お知らせ】公式サイトをリニューアルしました",
+    "date": "2026.12.07",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">公式サイトをリニューアルしました。合言葉は「建てる日も、ごろごろする日も。」です。ページのURLは変わりません。</p><ul style=\"list-style-type: square; padding-left: 20px; margin-bottom: 15px; color: #444444; line-height: 1.7;\"><li style=\"margin-bottom: 5px;\"><strong>トップページと案内ページ：</strong>はじめての方が参加の方法を見つけやすい構成にしました。</li><li style=\"margin-bottom: 5px;\"><strong>見やすさ：</strong>角ばった枠を丸くし、暗い表示で読みにくかった箇所を直しました。</li></ul><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">はじめての方は<a href=\"https://hakoniwa-craft.com/pages/getting-started.html\" target=\"_blank\" rel=\"noopener noreferrer\">こちら</a>、よくある質問は<a href=\"https://hakoniwa-craft.com/pages/faq.html\" target=\"_blank\" rel=\"noopener noreferrer\">こちら</a>をご覧ください。</p>"
+  },
+  {
+    "id": "12-07-1_20-rules-revision",
+    "title": "【重要】ルールを読みやすく、ゆるくしました（12/8施行）",
+    "date": "2026.12.07",
+    "category_id": "4",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">2026年12月7日に規約の改定を公布しました。12月8日に施行します。</p><ul style=\"list-style-type: square; padding-left: 20px; margin-bottom: 15px; color: #444444; line-height: 1.7;\"><li style=\"margin-bottom: 5px;\"><strong>基本ルール：</strong>1ページの短い形にしました。</li><li style=\"margin-bottom: 5px;\"><strong>ワールド・建築：</strong>PvPの事前相談や申請の定めなど、一部の定めを削除または改めました。荒らし・盗み・不正ツールへの対処は変わりません。</li><li style=\"margin-bottom: 5px;\"><strong>プライバシーポリシー：</strong>管理用の統計画面で表示する範囲などを定めました。</li><li style=\"margin-bottom: 5px;\"><strong>ライセンス：</strong>独自プラグインの利用条件は、各リポジトリのLICENSEによることを明記しました。</li></ul><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">一部の規約は条番号が繰り上がっています。ゲームでは、同意の確認がもう一度表示されます。</p><p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">基本ルールは<a href=\"https://docs.hakoniwa-craft.com/basic-rules\" target=\"_blank\" rel=\"noopener noreferrer\">こちら</a>、変更の詳しい内容は<a href=\"https://docs.hakoniwa-craft.com/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">更新履歴</a>をご覧ください。</p>"
+  },
+  {
+    "id": "12-07-1_10-server-update",
+    "title": "【アップデート】チュートリアルと移動コマンドなどを変更しました",
+    "date": "2026.12.07",
+    "category_id": "2",
+    "author": "運営チーム",
+    "content": "<p style=\"font-size: 15px; line-height: 1.8; color: #333333; margin-bottom: 15px;\">ゲームサーバーを次のように変更しました。</p><ul style=\"list-style-type: square; padding-left: 20px; margin-bottom: 15px; color: #444444; line-height: 1.7;\"><li style=\"margin-bottom: 5px;\"><strong>チュートリアル：</strong>問題を5問にしました。</li><li style=\"margin-bottom: 5px;\"><strong>移動コマンド：</strong>/life・/creative・/lobby を用意しました。ロビーは調整中です。</li><li style=\"margin-bottom: 5px;\"><strong>コマンドの書き方：</strong>案内を「h」の付かない名前にそろえました。</li><li style=\"margin-bottom: 5px;\"><strong>ショップ：</strong>1つの容器に、看板を複数付けて使えるようになりました。</li></ul>"
+  },
+  {
     "id": "11-28-1_30-site-update",
     "title": "【お知らせ】公式サイトのギャラリーと参加方法の案内、投票ページを更新しました",
     "date": "2026.11.28",
